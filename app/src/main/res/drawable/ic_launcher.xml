@@ -1,0 +1,41 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Dark background -->
+    <path
+        android:fillColor="#0F1625"
+        android:pathData="M0,0 L108,0 L108,108 L0,108 Z"/>
+
+    <!-- Lock body (rounded rectangle) -->
+    <path
+        android:fillColor="#1E2D4A"
+        android:strokeColor="#3D5A8A"
+        android:strokeWidth="2"
+        android:pathData="M30,52 L78,52 Q82,52 82,56 L82,84 Q82,88 78,88 L30,88 Q26,88 26,84 L26,56 Q26,52 30,52 Z"/>
+
+    <!-- Lock shackle -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#3D5A8A"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round"
+        android:pathData="M40,52 L40,38 Q40,22 54,22 Q68,22 68,38 L68,52"/>
+
+    <!-- Crescent moon inside lock body -->
+    <!-- Full circle clipped by offset circle to make crescent -->
+    <path
+        android:fillColor="#F4A828"
+        android:pathData="M54,62 Q66,62 66,70 Q66,78 54,78 Q46,78 42,72 Q47,74 52,71 Q59,67 59,62 Q56.5,62 54,62 Z"/>
+
+    <!-- Small stars around crescent -->
+    <path
+        android:fillColor="#F4A828"
+        android:pathData="M72,60 L73,63 L76,63 L73.5,65 L74.5,68 L72,66 L69.5,68 L70.5,65 L68,63 L71,63 Z"
+        android:scaleX="0.5"
+        android:scaleY="0.5"
+        android:translateX="23"
+        android:translateY="8"/>
+</vector>

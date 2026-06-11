@@ -1,0 +1,25 @@
+# Gradle
+.gradle/
+build/
+app/build/
+
+# Android Studio
+.idea/
+*.iml
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Keystore — NEVER commit signing keys
+*.jks
+*.keystore
+keystore.properties
+release/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated
+app/src/main/res/values/strings.xml.bak
